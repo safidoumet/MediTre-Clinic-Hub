@@ -1,0 +1,100 @@
+.navbar-custom {
+  background-color: #fff !important;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+  padding: 1rem 0;
+}
+
+.navbar-custom .navbar-brand {
+  font-weight: 700;
+  font-size: 24px;
+  color: #1f2278 !important;
+  transition: all 0.3s ease;
+}
+
+.navbar-custom .navbar-brand:hover {
+  transform: scale(1.05);
+}
+
+.navbar-custom .navbar-nav .nav-link {
+  color: #1f2278 !important;
+  font-weight: 500;
+  margin: 0 0.5rem;
+  transition: all 0.3s ease;
+  position: relative;
+}
+
+.navbar-custom .navbar-nav .nav-link::after {
+  content: '';
+  position: absolute;
+  bottom: -5px;
+  left: 0;
+  width: 0;
+  height: 2px;
+  background: linear-gradient(90deg, #0284c7, #f97316);
+  transition: width 0.3s ease;
+}
+
+.navbar-custom .navbar-nav .nav-link:hover::after {
+  width: 100%;
+}
+
+.navbar-custom .dropdown-menu {
+  background: white;
+  border: 1px solid #e0e0e0;
+  border-radius: 8px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+}
+
+.navbar-custom .dropdown-menu .dropdown-item {
+  color: #1f2278;
+  transition: all 0.3s ease;
+}
+
+.navbar-custom .dropdown-menu .dropdown-item:hover,
+.navbar-custom .dropdown-menu .dropdown-item:active {
+  background: linear-gradient(90deg, #e8f4ff, #fff);
+  color: #0284c7;
+  border-radius: 4px;
+}
+
+.navbar-custom .btn {
+  background: linear-gradient(90deg, #0284c7, #1f2278);
+  color: white;
+  border: none;
+  border-radius: 8px;
+  padding: 0.6rem 1.5rem;
+  font-weight: 600;
+  transition: all 0.3s ease;
+}
+
+.navbar-custom .btn:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 8px 16px rgba(2, 132, 199, 0.3);
+  color: white;
+}
+
+/* Mobile responsiveness */
+@media (max-width: 992px) {
+  .navbar-custom .navbar-nav {
+    text-align: center;
+  }
+
+  .navbar-custom .navbar-nav .nav-link {
+    padding: 0.5rem 0;
+    margin: 0.5rem 0;
+  }
+
+  .navbar-custom .dropdown-menu {
+    background: #f9f9f1;
+    border: none;
+  }
+
+  .navbar-custom .btn {
+    width: 100%;
+    margin-top: 0.5rem;
+  }
+}
+    font-size: 24px;
+    font-weight: 600;
+    color: #1f2278;
+  }
